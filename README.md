@@ -1,46 +1,46 @@
-# Awesome-ERP-Small-Midsize-Business
+<div align="center">
+  <img src="assets/banner.svg" alt="Awesome ERP for Small & Midsize Business Banner" width="100%"/>
+</div>
 
-## Top ERP (Small & Midsize Business) Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-ERP-Small-Midsize-Business/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-ERP-Small-Midsize-Business"><img src="https://img.shields.io/badge/Focus-SMB%20ERP%20%26%20MRP-0ea5e9?style=flat-square" alt="Focus"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome ERP for Small & Midsize Business (SMB)
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on All-in-One SMB ERP Suites, Double-Entry Accounting & Invoicing, Inventory & Warehouse Management, Light Manufacturing (BOM/MRP), CRM & Point-of-Sale (POS)*  
-
-**Last updated: December 2026**
-
-
+> **Curated List of Top Cloud ERP SaaS Platforms & Open-Source ERP, Accounting, Inventory, WMS, and MRP Software for Growing Businesses**  
+> *Focused on All-in-One SMB ERP Suites, Double-Entry Accounting & Invoicing, Multi-Warehouse Inventory Management, Light Manufacturing (BOM/MRP), CRM & Point-of-Sale (POS)*  
+> **Last updated: December 2026**
 
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **ERP (Small & Midsize Business)**. These unified business management suites help growing SMEs and mid-market companies replace disconnected spreadsheets with a single source of truth—covering double-entry accounting and tax compliance, multi-warehouse inventory, Bills of Materials (BOM) and light manufacturing (MRP), purchasing, sales/CRM, e-commerce sync, and Point-of-Sale (POS).
 
-
-
-**Examples** include SAP Business One, Microsoft Dynamics 365 Business Central, Oracle NetSuite, Acumatica Cloud ERP, Odoo Enterprise, Intuit QuickBooks Enterprise, Sage 100cloud, Katana Cloud Inventory, MRPeasy, and Cin7 (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, flagship all-in-one SMB ERP suites (Odoo Community, ERPNext, Dolibarr, iDempiere, Tryton, Apache OFBiz, Flectra), specialized open-source inventory & manufacturing tools (InvenTree, OpenBoxes, Part-DB), and SME accounting/invoicing engines (Akaunting, Invoice Ninja, Bigcapital, Crater) — ideal for SMB founders, technical consultants, ERP developers, and finance/operations leads.
-
-
-
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+- **Estimated Market Size:** The global ERP market stands at **$77B–$83B** (2025–2026), with Small & Midsize Businesses (SMBs) representing **60%–65%** of total system consumption and the SMB Cloud ERP sub-segment alone valued at **$41B–$49B** (growing at **15%–21% CAGR**).
+- **Market Structure (Fragmented vs. Concentrated):** The SMB ERP sector is **fundamentally fragmented**—over **68%** of market revenue is spread across a long tail of regional, vertical-specific, and open-source providers—though the upper cloud tier shows **moderate concentration** around major platform ecosystems (Microsoft, Oracle NetSuite, SAP, Intuit, and Sage).
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,130 +55,75 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Katana Cloud Inventory & Manufacturing](https://katanamrp.com)** | Visual cloud inventory and manufacturing ERP built for modern direct-to-consumer (D2C) and SMB makers featuring real-time BOM stock allocation, shop-floor tracking, and Shopify/QuickBooks sync. | $0/mo (Free tier); custom annual contract (Katana Advantage) | Free forever plan up to 30 SKUs (unlimited users); 15-day trial of unlimited SKUs on signup | ~$10M+ est. ARR ($66M+ raised) |
 | **[MRPeasy](https://mrpeasy.com)** | Cloud-based MRP and production planning software tailored for small manufacturers (10–200 employees) offering production scheduling, procurement, inventory lot tracking, and cost estimation. | $49/user/mo (Starter; 1–10 users, then $79/mo per 10-user group) | 15-day free trial (no credit card), extendable up to 30 days by completing onboarding tasks | ~$3.4M–$5M est. ARR |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
 
-
-
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Flagship open-source all-in-one SMB ERP suite uniting CRM, Sales, Double-Entry Accounting, Multi-Warehouse Inventory, Manufacturing (MRP), Point-of-Sale (POS), Projects, Website, and HR.
 
-
-
-- **[ERPNext (`frappe/erpnext`)](https://github.com)**  
-
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive, 100% open-source enterprise-grade ERP built on Python/Frappe covering Accounting (with regional tax compliance like India GST), Inventory, Manufacturing, CRM, Buying/Selling, Projects, and HR.
 
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Popular open-source invoicing, expenses, time-tracking, and client-portal platform built for freelancers and small businesses with multi-currency billing and payment gateway integrations.
 
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software designed for small businesses and freelancers, featuring cash-flow tracking, invoicing, expense management, and an extensible app marketplace.
 
-- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com)**  
+- **[Crater (`crater-invoice-inc/crater`)](https://github.com/crater-invoice-inc/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice-inc/crater?style=social&color=white)](https://github.com/crater-invoice-inc/crater/stargazers)  
+  Open-source invoicing and expense-tracking web and mobile application built with Laravel and Vue.js for small businesses and solo founders.
 
+- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+  Intuitive open-source inventory management system providing part tracking, BOM management, stock locations, supplier orders, and barcode scanning for workshops and SMB manufacturers.
+
+- **[Dolibarr ERP & CRM (`Dolibarr/dolibarr`)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Clean, lightweight, easy-to-install open-source ERP and CRM suite built on PHP/MySQL/PostgreSQL—ideal for SMEs needing invoicing, stock management, BOM manufacturing, HR, and accounting without bloat.
 
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+  Modern open-source double-entry accounting and financial reporting platform for SMBs featuring bank reconciliation, automated invoicing, and inventory tracking.
 
-
-- **[iDempiere (`idempiere/idempiere`)](https://github.com)**  
-
-  Mature, enterprise-capable open-source ERP, CRM, and Supply Chain platform (descendant of Compiere/ADempiere) featuring multi-organization accounting, warehouse management, Libero MRP, and OSGi plugins.
-
-
-
-- **[Tryton (`tryton/tryton`)](https://github.com)**  
-
-  Modular, three-tier open-source business software platform written in Python offering strict double-entry accounting, multi-location inventory, production BOMs, project billing, and CRM.
-
-
-
-- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com)**  
-
-  Apache Foundation open-source ERP framework providing built-in Accounting, Order Management, Manufacturing (MRP), Warehouse/Facility management, CRM, and E-Commerce storefronts.
-
-
-
-- **[Flectra (`flectra-hq/flectra`)](https://gitlab.com)**  
-
-  Open-source ERP and CRM platform featuring integrated accounting, manufacturing orders, multi-warehouse inventory, Point-of-Sale (POS), helpdesk, and website builder modules.
-
-
-
-- **[InvenTree (`inventree/InvenTree`)](https://github.com)**  
-
-  Modern, developer-friendly open-source Inventory Management System built on Python/Django—an ideal Katana/Cin7 alternative for part tracking, multi-level BOMs, supplier pricing, and barcode labels.
-
-
-
-- **[OpenBoxes (`openboxes/openboxes`)](https://github.com)**  
-
-  Open-source supply chain and Warehouse Management System (WMS) built for managing multi-site stock movements, bin locations, lot/expiration dates, and purchase requisitions.
-
-
-
-- **[Akaunting (`akaunting/akaunting`)](https://github.com)**  
-
-  Modern, free, self-hosted open-source online accounting software built with Laravel and Vue.js—serving as a sleek QuickBooks/Xero alternative for cash flow, invoicing, expenses, and vendor bills.
-
-
-
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com)**  
-
-  Fast, modern open-source financial accounting and inventory management platform built with TypeScript, Node.js, and React offering double-entry ledgers, multi-currency, and real-time P&L reports.
-
-
-
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com)**  
-
-  Popular open-source invoicing, quoting, time-tracking, and expense management suite supporting 40+ payment gateways, recurring billing, client portals, and inventory items.
-
-
-
-- **[Crater (`crater-invoice/crater`)](https://github.com)**  
-
-  Clean, lightweight open-source invoicing and expense-tracking web and mobile app built with Laravel and Vue for freelancers and small businesses.
-
-
-
-- **[metasfresh (`metasfresh/metasfresh`)](https://github.com)**  
-
-  High-throughput open-source ERP engineered in Java and React specifically for fast-moving wholesale distribution, automated warehouse picking, EDI, and batch tracking.
-
-
-
-- **[ADempiere (`adempiere/adempiere`)](https://github.com)**  
-
-  Established open-source ERP, CRM, and SCM business suite supporting multi-currency accounting, material management, manufacturing workflows, and Point-of-Sale.
-
-
-
-- **[Part-DB (`Part-DB/Part-DB-server`)](https://github.com)**  
-
+- **[Part-DB (`Part-DB/Part-DB-server`)](https://github.com/Part-DB/Part-DB-server)** [![GitHub stars](https://img.shields.io/github/stars/Part-DB/Part-DB-server?style=social&color=white)](https://github.com/Part-DB/Part-DB-server/stargazers)  
   Open-source inventory and component management platform tailored for small electronics manufacturers, R&D workshops, and assembly businesses with barcode generation.
 
+- **[Apache OFBiz (`apache/ofbiz-framework`)](https://github.com/apache/ofbiz-framework)** [![GitHub stars](https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white)](https://github.com/apache/ofbiz-framework/stargazers)  
+  Apache Foundation open-source ERP framework providing built-in Accounting, Order Management, Manufacturing (MRP), Warehouse/Facility management, CRM, and E-Commerce storefronts.
 
+- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+  Open-source supply chain and warehouse management system (WMS) designed for tracking inventory, lot/expiration dates, purchase orders, and multi-site stock transfers.
 
-- **[FrontAccounting (`FrontAccountingERP/FA`)](https://github.com)**  
+- **[iDempiere (`idempiere/idempiere`)](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+  Mature, enterprise-capable open-source ERP, CRM, and Supply Chain platform (descendant of Compiere/ADempiere) featuring multi-organization accounting, warehouse management, Libero MRP, and OSGi plugins.
 
-  Lightweight, battle-tested open-source web accounting and ERP system written in PHP/MySQL covering purchase orders, sales orders, inventory valuation, and multi-currency General Ledger.
+- **[Tryton (`tryton/tryton`)](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+  Modular, three-tier open-source business software platform written in Python offering strict double-entry accounting, multi-location inventory, production BOMs, project billing, and CRM.
 
+- **[Flectra (`flectra-hq/flectra`)](https://gitlab.com/flectra-hq/flectra)** *(GitLab)*  
+  Open-source ERP and CRM platform featuring integrated accounting, manufacturing orders, multi-warehouse inventory, Point-of-Sale (POS), helpdesk, and website builder modules.
 
+---
 
-- **[Twenty (`twentyhq/twenty`) & EspoCRM (`espocrm/espocrm`)](https://github.com)**  
+## 🤝 How to Contribute
 
-  Modern open-source CRM platforms frequently paired with lightweight accounting/inventory systems to manage SMB sales pipelines, customer accounts, and quotes.
+1. Fork this repository.
+2. Add or update an entry in alphabetical/sorted order with a factual description and official link.
+3. Open a Pull Request!
 
+---
 
+## 📈 Star History
 
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-ERP-Small-Midsize-Business&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-ERP-Small-Midsize-Business&type=date&legend=top-left)
 
-  Self-hostable workflow automation engine connecting SMB ERPs (`ERPNext` / `Odoo` / `Akaunting`) seamlessly with Shopify, WooCommerce, Stripe, Razorpay, Slack, and shipping carriers.
+---
 
+## 💖 Support
 
+Thank you for exploring **Awesome ERP for Small & Midsize Business**! If this curated list helped you evaluate an ERP, accounting, or inventory platform:
 
-- **[Metabase (`metabase/metabase`) & Frappe Insights (`frappe/insights`)](https://github.com)**  
-
-  User-friendly open-source Business Intelligence platforms layered over SMB ERP databases to visualize cash flow, gross margins, inventory turnover, and top-selling SKUs.
-
-
-
-### Additional Strong Open-Source Options
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute your favorite SMB ERP tools
+- 📢 **Share** it with founders, finance leads, and ERP developers
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
