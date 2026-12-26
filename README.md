@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[SAP Business One](https://sap.com)**  
-
-  All-in-one ERP solution designed specifically for small and midsize businesses covering financials, sales/CRM, purchasing, inventory, light manufacturing, and SAP HANA real-time analytics.
-
-
-
-- **[Microsoft Dynamics 365 Business Central](https://microsoft.com)**  
-
-  Cloud-native SMB ERP platform uniting financial management, supply chain, project accounting, sales, and service operations with seamless Microsoft 365, Excel, and Copilot integration.
-
-
-
-- **[Oracle NetSuite](https://netsuite.com)**  
-
-  Comprehensive cloud ERP suite empowering fast-growing mid-market businesses with multi-entity financial consolidation, order/inventory management, CRM, and e-commerce automation.
-
-
-
-- **[Acumatica Cloud ERP](https://acumatica.com)**  
-
-  Modern cloud ERP built for small and mid-market organizations featuring modular Financial, Distribution, Manufacturing, Construction, and Retail editions with unlimited-user licensing.
-
-
-
-- **[Odoo Enterprise (Odoo.sh & SaaS)](https://odoo.com)**  
-
-  Modular all-in-one business suite offering Accounting, Inventory, MRP Manufacturing, CRM, E-Commerce, POS, HR, and Studio low-code customization with commercial support.
-
-
-
-- **[Intuit QuickBooks Enterprise](https://intuit.com)**  
-
-  High-capacity accounting and business management software tailored for growing SMBs featuring advanced inventory tracking, job costing, custom user permissions, and payroll integration.
-
-
-
-- **[Sage 100cloud](https://sage.com)**  
-
-  Cloud-connected ERP and accounting platform widely used by SMB manufacturers, distributors, and service companies for financial controls, inventory management, and order processing.
-
-
-
-- **[Katana Cloud Inventory & Manufacturing](https://katanamrp.com)**  
-
-  Visual cloud inventory and manufacturing ERP built for modern direct-to-consumer (D2C) and SMB makers featuring real-time BOM stock allocation, shop-floor tracking, and Shopify/QuickBooks sync.
-
-
-
-- **[MRPeasy](https://mrpeasy.com)**  
-
-  Cloud-based MRP and production planning software tailored for small manufacturers (10–200 employees) offering production scheduling, procurement, inventory lot tracking, and cost estimation.
-
-
-
-- **[Cin7 (Cin7 Core & Omni)](https://cin7.com)**  
-
-  Connected inventory management and light-manufacturing SaaS uniting multi-warehouse stock control, B2B portals, EDI, POS, and automated accounting/e-commerce integrations.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Dynamics 365 Business Central](https://microsoft.com)** | Cloud-native SMB ERP platform uniting financial management, supply chain, project accounting, sales, and service operations with seamless Microsoft 365, Excel, and Copilot integration. | $80/user/mo (Essentials); $110/user/mo (Premium); $8/user/mo (Team Members) | 30-day free trial (full feature access with sample or own data; work/school email required, no credit card) | ~$331.8B annual revenue (Microsoft, FY 2026) |
+| **[Oracle NetSuite](https://netsuite.com)** | Comprehensive cloud ERP suite empowering fast-growing mid-market businesses with multi-entity financial consolidation, order/inventory management, CRM, and e-commerce automation. | ~$999–$1,500+/mo base license + ~$99–$199/user/mo (billed annually) | No self-service free trial; partner-guided evaluation / 14-day test-drive environment via sales | ~$67.4B annual revenue (Oracle, FY 2026) |
+| **[SAP Business One](https://sap.com)** | All-in-one ERP solution designed specifically for small and midsize businesses covering financials, sales/CRM, purchasing, inventory, light manufacturing, and SAP HANA real-time analytics. | ~$38–$50/user/mo (Starter, up to 5 users); ~$91–$150+/user/mo (Professional) | No self-service free trial; time-limited sandbox trials available via authorized SAP partners | ~€32.54B (~$41.6B) annual revenue (SAP, FY 2025) |
+| **[Intuit QuickBooks Enterprise](https://intuit.com)** | High-capacity accounting and business management software tailored for growing SMBs featuring advanced inventory tracking, job costing, custom user permissions, and payroll integration. | ~$2,210/year (Silver plan) | 30-day free trial (full desktop download with own data, no credit card required) | ~$21.4B annual revenue (Intuit, FY 2026) |
+| **[Sage 100cloud](https://sage.com)** | Cloud-connected ERP and accounting platform widely used by SMB manufacturers, distributors, and service companies for financial controls, inventory management, and order processing. | ~$45–$50/user/mo (baseline estimate via resellers; quote-based bundles) | No free tier or free trial; custom live demos only via Sage or certified partners | ~£2.78B annual revenue (Sage Group, FY 2026) |
+| **[Odoo Enterprise (Odoo.sh & SaaS)](https://odoo.com)** | Modular all-in-one business suite offering Accounting, Inventory, MRP Manufacturing, CRM, E-Commerce, POS, HR, and Studio low-code customization with commercial support. | $24.90/user/mo (Standard, 1st year annual; $31.10/user/mo renewal) | Free forever "One App Free" plan (1 app, unlimited users, Odoo Online) + 15-day free trial for all apps | €10B valuation / €620M revenue (Odoo) |
+| **[Acumatica Cloud ERP](https://acumatica.com)** | Modern cloud ERP built for small and mid-market organizations featuring modular Financial, Distribution, Manufacturing, Construction, and Retail editions with unlimited-user licensing. | ~$10,000+/year (resource/transaction-based, unlimited users) | No self-service free trial; custom demos and guided proof-of-concept evaluations via partners | ~$2B acquisition valuation (2025) |
+| **[Cin7 (Cin7 Core & Omni)](https://cin7.com)** | Connected inventory management and light-manufacturing SaaS uniting multi-warehouse stock control, B2B portals, EDI, POS, and automated accounting/e-commerce integrations. | $349/mo (Cin7 Core Standard: up to 5 users, 2 integrations, ~6,000 orders/yr) | 14-day free trial for Cin7 Core (no credit card required; data deleted if not subscribed) | ~$35M–$40M est. ARR ($500M PE continuation fund) |
+| **[Katana Cloud Inventory & Manufacturing](https://katanamrp.com)** | Visual cloud inventory and manufacturing ERP built for modern direct-to-consumer (D2C) and SMB makers featuring real-time BOM stock allocation, shop-floor tracking, and Shopify/QuickBooks sync. | $0/mo (Free tier); custom annual contract (Katana Advantage) | Free forever plan up to 30 SKUs (unlimited users); 15-day trial of unlimited SKUs on signup | ~$10M+ est. ARR ($66M+ raised) |
+| **[MRPeasy](https://mrpeasy.com)** | Cloud-based MRP and production planning software tailored for small manufacturers (10–200 employees) offering production scheduling, procurement, inventory lot tracking, and cost estimation. | $49/user/mo (Starter; 1–10 users, then $79/mo per 10-user group) | 15-day free trial (no credit card), extendable up to 30 days by completing onboarding tasks | ~$3.4M–$5M est. ARR |
 
 
 
